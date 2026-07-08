@@ -207,7 +207,107 @@
             align-items: center;
             justify-content: center;
             height: 100%;
-            color: #64748b;
+        }
+
+        /* 모바일 반응형 디자인 */
+        @media (max-width: 768px) {
+            body {
+                overflow: auto;
+                height: auto;
+            }
+
+            .container {
+                flex-direction: column;
+                height: auto;
+                min-height: 100vh;
+            }
+
+            .sidebar {
+                width: 100%;
+                border-right: none;
+                border-bottom: 1px solid #e5e7eb;
+                box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            }
+
+            .sidebar-header {
+                padding: 16px 20px;
+            }
+
+            .sidebar-title {
+                font-size: 18px;
+            }
+
+            .region-list {
+                padding: 12px;
+                max-height: 200px;
+            }
+
+            .region-item {
+                padding: 12px 16px;
+                margin-bottom: 8px;
+            }
+
+            .region-name {
+                font-size: 14px;
+            }
+
+            .main-header {
+                padding: 16px 20px;
+            }
+
+            .main-title {
+                font-size: 20px;
+            }
+
+            .today-badge {
+                font-size: 12px;
+                padding: 3px 10px;
+                margin-left: 8px;
+            }
+
+            .market-container {
+                padding: 16px 20px;
+            }
+
+            .market-grid {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+
+            .market-card {
+                padding: 18px;
+            }
+
+            .market-name {
+                font-size: 17px;
+            }
+
+            .market-info {
+                font-size: 13px;
+            }
+
+            .day-badge {
+                font-size: 12px;
+                padding: 5px 10px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .sidebar-title {
+                font-size: 16px;
+            }
+
+            .main-title {
+                font-size: 18px;
+            }
+
+            .market-card {
+                padding: 14px;
+            }
+
+            .market-name {
+                font-size: 15px;
+            }
         }
 
         .placeholder-icon {
@@ -240,27 +340,6 @@
         .region-list::-webkit-scrollbar-thumb:hover,
         .market-container::-webkit-scrollbar-thumb:hover {
             background: #94a3b8;
-        }
-
-        @media (max-width: 1024px) {
-            .container {
-                flex-direction: column;
-            }
-
-            .sidebar {
-                width: 100%;
-                height: 40%;
-                border-right: none;
-                border-bottom: 1px solid #e5e7eb;
-            }
-
-            .main-content {
-                height: 60%;
-            }
-
-            .market-grid {
-                grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-            }
         }
     </style>
 </head>
